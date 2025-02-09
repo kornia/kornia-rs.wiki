@@ -46,12 +46,12 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
 
 ### Projects Index
 
-1. [Implement modular VO Slam API](#implement-modular-vo-slam-api)
-2. [Implement efficient lightweight VLM](#idea-implement-lightweight-vlm-smol-vlm)
-3. [Apriltag and QR code detectors](#apriltag-qr-detectors)
-4. [Improve ICP algorithm](#icp-algorithm)
-5. [Implement GPU image transforms](#gpu-image-transforms)
-6. [Android app to run NN model in Gpu](#android-app-nn)
+1. [Implement modular VO Slam API](#idea-implement-of-vo-slam-api)
+2. [Implement efficient lightweight VLM](#idea-implement-efficient-lightweight-vlm-smol-vlm)
+3. [Apriltag and QR code detectors](#idea-apriltag-and-qr-code-detectors)
+4. [Improve ICP algorithm](#idea-improve-icp-algorithm)
+5. [Implement GPU image transforms](#idea-implement-gpu-image-transforms)
+6. [Android app to run NN model in Gpu](#idea-android-app-to-run-nn-model-in-gpu)
 
 ** _projects ideas are ordered by soft priority_
 
