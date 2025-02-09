@@ -1,0 +1,31 @@
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdJRZKLsLR89guwbmX3HUEW0NjHHAunsqxSxJRmBiEKVfyFjod9leXiRoqha2qX_npVgARW9ruTFmGDuGHOLBUgZqGkHPXLAEUDrlajZGgBwTRPUC6Tnl32DZ20gN3FxY3or415RwR89Sztx1n5Pl6WC3vYy7slN6xmexpm-BTPTxsK5Btsuq0pVcYk1k/s1600/GSoC%20Banner.png)
+
+## What is Google Summer of Code
+
+> Google Summer of Code is a global, online program focused on bringing new contributors into open source software development. GSoC Contributors work with an open source organization on a 12+ week programming project under the guidance of mentors. https://summerofcode.withgoogle.com
+
+_more info:_ https://opensource.googleblog.com/2025/01/google-summer-of-code-2025-is-here.html
+
+## How to apply ?
+
+1. **Are you a >=18; oss beginner or student in an eligible country ? [ [READ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) ]** :student: :world_map: 
+2. **GO** through the [Project Ideas List](#kornia-project-ideas-list) list below :page_facing_up: 
+4. Pre-Apply to this [[ **FORM** ]](https://docs.google.com/forms/d/e/1FAIpQLSe_hzW66VckWIX0Gd9RVQ6Kzd02RjmDbOVctbU1Z9Sz0pdVGQ/viewform?usp=pp_url) **AND** join Kornia Slack [[ **JOIN** ](https://join.slack.com/t/kornia/shared_invite/zt-csobk21g-2AQRi~X9Uu6PLMuUZdvfjA)]
+5. **IF** you are contacted by a mentor **THEN** write the project proposal :writing_hand:
+6. **ELSE** improve your skills and try next year :repeat:
+7. **SUBMIT** your project proposal through [GSoC website](https://summerofcode.withgoogle.com/dashboard) !! **(VERY IMPORTANT)** :warning: :warning:
+8. The project admins will balance the applications :shipit: :balance_scale:
+9. **IF** you passed this process **THEN** Congratulations!! You're in !! :tada: :fireworks: 
+10. **GO TO** [How do I pass the GSoC evaluations ?](#how-do-i-pass-the-gsoc-evaluations-) :arrow_right: :rocket:
+
+**DISCLAIMERS:**
+ - We won't consider any application from a student that hasn't been contacted by a mentor.
+ - Projects without a detailed schedule won't be considered. :calendar: 
+ - The GSoC is a full-time internship; do not expect being contacted or if you are already working.
+ - A Project failure is not an option; we won't take that risk.
+ - The final application is on the GSoC site; otherwise your are out.
+ - Do not open useless pull requests to increase your git history; we know how to detect fake profiles.
+ - Pre-selected students might expect a screen interview.
+ - Google pays to the student; not kornia.org.
+ - If you are not notified by Google; you are not in.
+ - Read the GSoC student [**GUIDELINES**](https://google.github.io/gsocguides/student/) & [**FAQ**](https://developers.google.com/open-source/gsoc/faq)
