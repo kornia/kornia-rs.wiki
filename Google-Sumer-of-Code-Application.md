@@ -31,6 +31,15 @@ _more info:_ https://opensource.googleblog.com/2025/01/google-summer-of-code-202
  - Read the GSoC student [**GUIDELINES**](https://google.github.io/gsocguides/student/) & [**FAQ**](https://developers.google.com/open-source/gsoc/faq)
 
 
+## How do I pass the GSoC evaluations?
+
+The program duration is ~2months; we will be flexible but there are some major [**RULES**](https://google.github.io/gsocguides/student/evaluations).
+
+:bangbang: To **PASS** the mid-term and final evaluations you **MUST** have a **MERGED** pull-request :arrow_right: you'll get your cut :sunglasses: 
+
+- Google pays you **IF ONLY IF** you pass the evaluations :godmode:
+- The mentors will evaluate you based on the performance during the project.
+
 ## Timeline
 
 The Full Program Timeline: https://developers.google.com/open-source/gsoc/timeline
