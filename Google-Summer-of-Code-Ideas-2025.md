@@ -1,14 +1,8 @@
-# Welcome to the [Google Summer of Code 2025](https://summerofcode.withgoogle.com) @ `Kornia`
-
-## :woman_technologist: [GO TO Ideas List](#kornia-project-ideas-list) 
-
 ![Google Summer of Code](https://raw.githubusercontent.com/kornia/data/main/gsoc_2024_banner.png)
-
-## Kornia Project Ideas List
 
 ⚠️ ⚠️ [[ **READ APPLICATION PROTOCOL**]](https://github.com/kornia/kornia-rs/wiki/Google-Sumer-of-Code-Application) ⚠️ ⚠️
 
-### Projects Index
+## Projects Index
 
 1. [Implement modular VO Slam API](#idea-implement-of-vo-slam-api)
 2. [Implement efficient SmolVLM](#idea-implement-efficient-smol-vlm)
@@ -19,9 +13,9 @@
 
 ** _projects ideas are ordered by soft priority_
 
-### Projects
+## Projects
 
-1. #### _IDEA:_ Implement of VO Slam API
+1. ### _IDEA:_ Implement of VO Slam API
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
@@ -31,7 +25,7 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. #### _IDEA:_ Implement efficient Smol VLM
+1. ### _IDEA:_ Implement efficient Smol VLM
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
@@ -41,7 +35,7 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. #### _IDEA:_ Apriltag and QR code detectors
+1. ### _IDEA:_ Apriltag and QR code detectors
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
@@ -51,7 +45,7 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. #### _IDEA:_ Improve ICP algorithm
+1. ### _IDEA:_ Improve ICP algorithm
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
@@ -61,7 +55,7 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. #### _IDEA:_ Implement GPU image transforms
+1. ### _IDEA:_ Implement GPU image transforms
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
@@ -71,7 +65,7 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. #### _IDEA:_ Android app to run NN model in Gpu
+1. ### _IDEA:_ Android app to run NN model in Gpu
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
