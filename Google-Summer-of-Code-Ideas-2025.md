@@ -11,7 +11,7 @@
 ### Projects Index
 
 1. [Implement modular VO Slam API](#idea-implement-of-vo-slam-api)
-2. [Implement efficient SmolVLM](#idea-implement-efficient-lightweight-vlm-smol-vlm)
+2. [Implement efficient SmolVLM](#idea-implement-efficient-smol-vlm)
 3. [Apriltag and QR code detectors](#idea-apriltag-and-qr-code-detectors)
 4. [Improve ICP algorithm](#idea-improve-icp-algorithm)
 5. [Implement GPU image transforms](#idea-implement-gpu-image-transforms)
