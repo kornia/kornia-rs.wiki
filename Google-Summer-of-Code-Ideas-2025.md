@@ -1,10 +1,12 @@
 # Welcome to the [Google Summer of Code 2025](https://summerofcode.withgoogle.com) @ `Kornia`
 
-## :woman_technologist: [GO TO Ideas List](#kornia-project-ideas-list)
+## :woman_technologist: [GO TO Ideas List](#kornia-project-ideas-list) 
 
 ![Google Summer of Code](https://raw.githubusercontent.com/kornia/data/main/gsoc_2024_banner.png)
 
 ## Kornia Project Ideas List
+
+⚠️ ⚠️ [[ **READ APPLICATION PROTOCOL**]](https://github.com/kornia/kornia-rs/wiki/Google-Sumer-of-Code-Application) ⚠️ ⚠️
 
 ### Projects Index
 
