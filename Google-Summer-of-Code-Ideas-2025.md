@@ -11,7 +11,7 @@
 ### Projects Index
 
 1. [Implement modular VO Slam API](#idea-implement-of-vo-slam-api)
-2. [Implement efficient lightweight VLM](#idea-implement-efficient-lightweight-vlm-smol-vlm)
+2. [Implement efficient SmolVLM](#idea-implement-efficient-lightweight-vlm-smol-vlm)
 3. [Apriltag and QR code detectors](#idea-apriltag-and-qr-code-detectors)
 4. [Improve ICP algorithm](#idea-improve-icp-algorithm)
 5. [Implement GPU image transforms](#idea-implement-gpu-image-transforms)
@@ -31,7 +31,7 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. #### _IDEA:_ Implement efficient lightweight VLM (Smol VLM)
+1. #### _IDEA:_ Implement efficient Smol VLM
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
