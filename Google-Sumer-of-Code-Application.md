@@ -29,3 +29,13 @@ _more info:_ https://opensource.googleblog.com/2025/01/google-summer-of-code-202
  - Google pays to the student; not kornia.org.
  - If you are not notified by Google; you are not in.
  - Read the GSoC student [**GUIDELINES**](https://google.github.io/gsocguides/student/) & [**FAQ**](https://developers.google.com/open-source/gsoc/faq)
+
+
+## Timeline
+
+The Full Program Timeline: https://developers.google.com/open-source/gsoc/timeline
+
+- [ ] **Org Applications Open** - [ January 27, 2025 ] :clapper: :heavy_check_mark:
+- [ ] **Org Application Deadline** - [ February 11 2025 ] :date: 
+- [ ] **Org Notification Date** - [ February 26, 2025 ] :pray:
+
