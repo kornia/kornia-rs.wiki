@@ -4,18 +4,18 @@
 
 ## Projects Index
 
-1. [Implement modular VO Slam API](#idea-implement-of-vo-slam-api)
-2. [Implement efficient SmolVLM](#idea-implement-efficient-smol-vlm)
-3. [Apriltag and QR code detectors](#idea-apriltag-and-qr-code-detectors)
-4. [Improve ICP algorithm](#idea-improve-icp-algorithm)
-5. [Implement GPU image transforms](#idea-implement-gpu-image-transforms)
-6. [Android app to run NN model in Gpu](#idea-android-app-to-run-nn-model-in-gpu)
+1. [Implement modular VO Slam API](#implement-of-vo-slam-api)
+2. [Implement efficient SmolVLM](#implement-efficient-smol-vlm)
+3. [Apriltag and QR code detectors](#apriltag-and-qr-code-detectors)
+4. [Improve ICP algorithm](#improve-icp-algorithm)
+5. [Implement GPU image transforms](#implement-gpu-image-transforms)
+6. [Android app to run NN model in Gpu](#android-app-to-run-nn-model-in-gpu)
 
 ** _projects ideas are ordered by soft priority_
 
 ## Projects
 
-1. ### _IDEA:_ Implement of VO Slam API
+1. ### Implement of VO Slam API
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
@@ -25,7 +25,7 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. ### _IDEA:_ Implement efficient Smol VLM
+1. ### Implement efficient Smol VLM
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
@@ -35,7 +35,7 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. ### _IDEA:_ Apriltag and QR code detectors
+1. ### Apriltag and QR code detectors
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
@@ -45,7 +45,7 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. ### _IDEA:_ Improve ICP algorithm
+1. ### Improve ICP algorithm
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
@@ -55,7 +55,7 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. ### _IDEA:_ Implement GPU image transforms
+1. ### Implement GPU image transforms
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
@@ -65,7 +65,7 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. ### _IDEA:_ Android app to run NN model in Gpu
+1. ### Android app to run NN model in Gpu
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
