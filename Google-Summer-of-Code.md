@@ -47,7 +47,7 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
 ### Projects Index
 
 1. [Implement modular VO Slam API](#implement-modular-vo-slam-api)
-2. [Implement efficient lightweight VLM](#smol-vlm)
+2. [Implement efficient lightweight VLM](#idea-implement-lightweight-vlm-smol-vlm)
 3. [Apriltag and QR code detectors](#apriltag-qr-detectors)
 4. [Improve ICP algorithm](#icp-algorithm)
 5. [Implement GPU image transforms](#gpu-image-transforms)
