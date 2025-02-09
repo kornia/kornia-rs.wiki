@@ -67,7 +67,7 @@ _more info:_ https://opensource.googleblog.com/2024/01/google-summer-of-code-202
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. #### _IDEA:_ Implement lightweight VLM (Smol VLM)
+1. #### _IDEA:_ Implement efficient lightweight VLM (Smol VLM)
      * ***Description:*** TODO
     * ***Expected Outcomes:***
       * TODO
