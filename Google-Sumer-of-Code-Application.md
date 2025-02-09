@@ -9,8 +9,8 @@ _more info:_ https://opensource.googleblog.com/2025/01/google-summer-of-code-202
 ## How to apply ?
 
 1. **Are you a >=18; oss beginner or student in an eligible country ? [ [READ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) ]** :student: :world_map: 
-2. **GO** through the [Project Ideas List](#kornia-project-ideas-list) list below :page_facing_up: 
-4. Pre-Apply to this [[ **FORM** ]](https://docs.google.com/forms/d/e/1FAIpQLSe_hzW66VckWIX0Gd9RVQ6Kzd02RjmDbOVctbU1Z9Sz0pdVGQ/viewform?usp=pp_url) **AND** join Kornia Slack [[ **JOIN** ](https://join.slack.com/t/kornia/shared_invite/zt-csobk21g-2AQRi~X9Uu6PLMuUZdvfjA)]
+2. **GO** through the [Project Ideas List](https://github.com/kornia/kornia-rs/wiki/Google-Summer-of-Code-Ideas-2025) list below :page_facing_up: 
+4. Pre-Apply to this [[ **FORM** ]](https://docs.google.com/forms/d/e/1FAIpQLSe_hzW66VckWIX0Gd9RVQ6Kzd02RjmDbOVctbU1Z9Sz0pdVGQ/viewform?usp=pp_url) **AND** join Kornia Discord [[ **JOIN** ](https://discord.com/invite/HfnywwpBnD)]
 5. **IF** you are contacted by a mentor **THEN** write the project proposal :writing_hand:
 6. **ELSE** improve your skills and try next year :repeat:
 7. **SUBMIT** your project proposal through [GSoC website](https://summerofcode.withgoogle.com/dashboard) !! **(VERY IMPORTANT)** :warning: :warning:
