@@ -129,8 +129,8 @@ The program duration is ~2months; we will be flexible but there are some major [
 
 ## Timeline
 
-The Full Program Timeline: https://summerofcode.withgoogle.com/programs/2024
+The Full Program Timeline: https://developers.google.com/open-source/gsoc/timeline
 
-- [x] **Org Applications Open** - [ January 22, 2024 ] :clapper: :heavy_check_mark:
-- [x] **Org Application Deadline** - [ February 07 2024 ] :date: 
-- [ ] **Org Notification Date** - [ February 21, 2024 ] :pray:
+- [ ] **Org Applications Open** - [ January 27, 2025 ] :clapper: :heavy_check_mark:
+- [ ] **Org Application Deadline** - [ February 11 2025 ] :date: 
+- [ ] **Org Notification Date** - [ February 26, 2025 ] :pray:
