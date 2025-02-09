@@ -13,7 +13,7 @@ _more info:_ https://opensource.googleblog.com/2025/01/google-summer-of-code-202
 4. Pre-Apply to this [[ **FORM** ]](https://docs.google.com/forms/d/e/1FAIpQLSe_hzW66VckWIX0Gd9RVQ6Kzd02RjmDbOVctbU1Z9Sz0pdVGQ/viewform?usp=pp_url) **AND** join Kornia Discord [[ **JOIN** ](https://discord.com/invite/HfnywwpBnD)]
 5. **IF** you are contacted by a mentor **THEN** write the project proposal :writing_hand:
 6. **ELSE** improve your skills and try next year :repeat:
-7. **SUBMIT** your project proposal through [GSoC website](https://summerofcode.withgoogle.com/dashboard) !! **(VERY IMPORTANT)** :warning: :warning:
+7. **SUBMIT** your project proposal through [GSoC website](https://summerofcode.withgoogle.com/dashboard) !! **(VERY IMPORTANT)** use this [[ **TIPS** ]](https://developers.google.com/open-source/gsoc/help/contributor-guidance) :warning: :warning:
 8. The project admins will balance the applications :shipit: :balance_scale:
 9. **IF** you passed this process **THEN** Congratulations!! You're in !! :tada: :fireworks: 
 10. **GO TO** [How do I pass the GSoC evaluations ?](#how-do-i-pass-the-gsoc-evaluations-) :arrow_right: :rocket:
