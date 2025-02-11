@@ -26,13 +26,16 @@
     * ***Duration:*** 350 hours
 
 1. ### Implement efficient Smol VLM
-     * ***Description:*** TODO
-    * ***Expected Outcomes:***
-      * TODO
+     * ***Description:*** The aim of this project is to bring State of the Art methods for lightweights Visual Language models into Kornia in Rust. Recently, Hugging Face released a family of small visual language models (SmolVLM) which can be a game changer for the industry to build applications in embedded devices using such aI models.
+    * ***Expected Outcomes:*** The expectation is to implement an API in Rust to integrate the latest SmolVLM model. Evaluate which NN engine suits better for this task, either onnxruntime (via ORT-Pyke) or Candle. It’s expected also to evaluate a native Rust implementation of the model and its feasibility. Tests and benchmarks in both desktop and nvidia jetson are also mandatory as part of the final delivery.
     * ***Resources:***
-      * TODO
+      * Rust Book: https://doc.rust-lang.org/book/
+      * ORT: https://ort.pyke.io/
+      * Candle: https://github.com/huggingface/candle
+      * SmolVLM: https://huggingface.co/HuggingFaceTB/SmolLM-1.7B-Instruct
+
     * ***Possible Mentors:*** [Miquel Farre](https://github.com/mfarre)
-    * ***Difficulty:*** Hard
+    * ***Difficulty:*** Medium
     * ***Duration:*** 350 hours
 
 1. ### Apriltag and QR code detectors
