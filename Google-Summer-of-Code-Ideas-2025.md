@@ -15,16 +15,6 @@
 
 ## Projects
 
-1. ### Implement of VO Slam API
-     * ***Description:*** TODO
-    * ***Expected Outcomes:***
-      * TODO
-    * ***Resources:***
-      * TODO
-    * ***Possible Mentors:*** [Pablo Vela](https://github.com/pablovela5620)
-    * ***Difficulty:*** Hard
-    * ***Duration:*** 350 hours
-
 1. ### Implement efficient Smol VLM
      * ***Description:*** The aim of this project is to bring State of the Art methods for lightweights Visual Language models into Kornia in Rust. Recently, Hugging Face released a family of small visual language models (SmolVLM) which can be a game changer for the industry to build applications in embedded devices using such aI models.
     * ***Expected Outcomes:*** The expectation is to implement an API in Rust to integrate the latest SmolVLM model. Evaluate which NN engine suits better for this task, either onnxruntime (via ORT-Pyke) or Candle. It’s expected also to evaluate a native Rust implementation of the model and its feasibility. Tests and benchmarks in both desktop and nvidia jetson are also mandatory as part of the final delivery.
@@ -108,5 +98,15 @@
       * ONNX Runtime with Rust Bindings:[ ORT](https://ort.pyke.io/)
       * Depth Estimation Models: [Depth-Anything, MiDaS, etc.]
     * ***Possible Mentors:*** [Christie Jacob](https://github.com/cjpurackal)
+    * ***Difficulty:*** Hard
+    * ***Duration:*** 350 hours
+
+1. ### Implement of VO Slam API
+     * ***Description:*** TODO
+    * ***Expected Outcomes:***
+      * TODO
+    * ***Resources:***
+      * TODO
+    * ***Possible Mentors:*** [Pablo Vela](https://github.com/pablovela5620)
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
