@@ -64,11 +64,17 @@
     * ***Duration:*** 350 hours
 
 1. ### Implement GPU image transforms
-     * ***Description:*** TODO
-    * ***Expected Outcomes:***
-      * TODO
+     * ***Description:*** This project has the main objective to improve the existing image transformations in the kornia-imgproc crate which are currently implemented in native CPU to be upgraded to GPU. Ideally, propose a plan to upgrade the functionality in this crate into efficient GPU implementations via CubeCL or similar that can support WGP in native Rust. An example would be geometric sampling transformations like resize, or warp_affine/warp_perspective. Additionally, color transformations and Distance Transform would be very welcomed.
+
+    * ***Expected Outcomes:*** Finished implementations of the functions with proper documentation, testing and benchmarking against existing libraries such OpenCV or Nvidia VPI. Examples and tutorials are expected as part of the end of the project delivery as testing in Nvidia Jetsons.
+
     * ***Resources:***
-      * TODO
+      * Rust Book: https://doc.rust-lang.org/book/
+      * Kornia Imgproc Crate: https://github.com/kornia/kornia-rs/tree/main/crates/kornia-imgproc
+      * CubeCL: https://github.com/tracel-ai/cubecl
+      * Nvidia VPI: https://docs.nvidia.com/vpi/index.html
+      * Opencv-rs: https://docs.rs/opencv/latest/opencv/
+
     * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba)
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
