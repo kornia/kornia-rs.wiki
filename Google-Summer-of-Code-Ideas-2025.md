@@ -39,11 +39,14 @@
     * ***Duration:*** 350 hours
 
 1. ### Apriltag and QR code detectors
-     * ***Description:*** TODO
-    * ***Expected Outcomes:***
-      * TODO
+     * ***Description:*** This project aims to implement in Kornia Rust curated detection algorithms useful for localization and calibration purposes. It’s very common to use April tags for camera calibration applications; or QR code detectors for more advanced machine vision applications. In the area of visual localization, common algorithms are FAST (because it is really fast), or ORB. With such methods kornia-rs could be used in many robotics applications together with existing foundational libraries such sophus-rs.
+    * ***Expected Outcomes:*** Implement efficient CPU versions of the above detectors with proper testing and benchmarking against common libraries such OpenCV or VPI. It’s expected also as part of the delivery to work together with the author of sophus-rs to show an integration of a calibration system using e.g the april tag detector and/or using FAST features for a Visual SLAM implementation.
     * ***Resources:***
-      * TODO
+      * Rust Book: https://doc.rust-lang.org/book/
+      * Nvidia VPI: https://docs.nvidia.com/vpi/index.html
+      * Opencv-rs: https://docs.rs/opencv/latest/opencv/
+      * Aprilgrid-rs: https://github.com/powei-lin/aprilgrid-rs
+      * Sophus-rs: https://github.com/sophus-vision/sophus-rs
     * ***Possible Mentors:*** [Hauke Strasdat](https://github.com/strasdat)
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
