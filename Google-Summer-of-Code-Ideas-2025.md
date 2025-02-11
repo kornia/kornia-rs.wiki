@@ -53,12 +53,25 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. ### Improve ICP algorithm
-     * ***Description:*** TODO
+1. ### Pose Estimation algorithms
+     * ***Description:*** This project aims to enhance Kornia-RS's capabilities in 3D registration and pose estimation by implementing and optimizing key algorithms, including:
+       * Improve existing Iterative Closest Point (ICP) for point cloud alignment by adding Point to Normal loss, or evaluate again KISS-ICP. Additionally, implement Truncated Signed Distance Function (TSDF). 
+       * Perspective-n-Point (PnP) and Efficient PnP (EPnP) for camera pose estimation
+       * Affine and similarity transformations (e.g., cv2.AffineTransform3D) for rigid and non-rigid transformations
+       * Potential optimizations for real-time performance and robustness
+
     * ***Expected Outcomes:***
-      * TODO
+      * A set of efficient, well-tested Rust implementations of the above algorithms
+      * Integration with Kornia-RS for seamless use in robotics, AR, and SLAM applications
+      * Benchmarking and comparison with existing implementations for accuracy and performance
+      * Comprehensive documentation and examples
+
     * ***Resources:***
-      * TODO
+      * Rust Book: https://doc.rust-lang.org/book/
+      * OpenCV’s implementations of PnP, EPnP, and affine transformations
+      * Research papers on pose estimation and 3D alignment
+      * Existing Rust crates for linear algebra and optimization
+
     * ***Possible Mentors:*** [Dmytro Mishkin](https://github.com/ducha-aiki)
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
