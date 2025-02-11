@@ -92,12 +92,21 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. ### Android app to run NN model in Gpu
-     * ***Description:*** TODO
+1. ### Depth Estimation on Android Using Rust
+     * ***Description:*** This project aims to develop an Android application using Rust to perform real-time depth estimation with ONNX Runtime via[ Rust bindings for ONNX Runtime](https://ort.pyke.io/). By leveraging Rust’s performance efficiency and memory safety, the application will enable on-device AI processing for applications in robotics, augmented reality (AR), SLAM, and 3D scene reconstruction.
+
     * ***Expected Outcomes:***
-      * TODO
+      * A fully functional Rust-based Android application capable of real-time depth estimation.
+      * Integration of ONNX Runtime via Pyke’s Rust bindings for optimized AI inference.
+      * Utilization of Android’s official Rust build system for compatibility and performance.
+      * A lightweight, user-friendly UI for depth visualization.
+      * Performance benchmarking to compare execution efficiency.
+      * Comprehensive documentation and a demo video showcasing real-world applications.
+
     * ***Resources:***
-      * TODO
+      * Android’s Official Build System for Rust Modules:[ Overview](https://source.android.com/docs/setup/build/rust/building-rust-modules/overview)
+      * ONNX Runtime with Rust Bindings:[ ORT](https://ort.pyke.io/)
+      * Depth Estimation Models: [Depth-Anything, MiDaS, etc.]
     * ***Possible Mentors:*** [Christie Jacob](https://github.com/cjpurackal)
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
