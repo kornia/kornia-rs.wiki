@@ -4,12 +4,12 @@
 
 ## Projects Index
 
-1. [Implement modular VO Slam API](#implement-of-vo-slam-api)
-2. [Implement efficient SmolVLM](#implement-efficient-smol-vlm)
-3. [Apriltag and QR code detectors](#apriltag-and-qr-code-detectors)
-4. [Pose Estimation algorithms](#pose-estimation-algorithms)
-5. [Implement GPU image transforms](#implement-gpu-image-transforms)
-6. [Android app to run NN model in Gpu](#android-app-to-run-nn-model-in-gpu)
+1. [Implement efficient SmolVLM](#implement-efficient-smol-vlm)
+2. [Apriltag and QR code detectors](#apriltag-and-qr-code-detectors)
+3. [Pose Estimation algorithms](#pose-estimation-algorithms)
+4. [Implement GPU image transforms](#implement-gpu-image-transforms)
+5. [Android app to run NN model in GPU](#android-app-to-run-nn-model-in-gpu)
+6. [Implement modular VO Slam API](#implement-of-vo-slam-api)
 
 ** _projects ideas are ordered by soft priority_
 
