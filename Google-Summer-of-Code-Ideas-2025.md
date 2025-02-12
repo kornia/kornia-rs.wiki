@@ -16,7 +16,7 @@
 ## Projects
 
 1. ### Implement efficient Smol VLM
-     * ***Description:*** The aim of this project is to bring State of the Art methods for lightweights Visual Language models into Kornia in Rust. Recently, Hugging Face released a family of small visual language models (SmolVLM) which can be a game changer for the industry to build applications in embedded devices using such aI models.
+     * ***Description:*** The aim of this project is to bring State of the Art methods for lightweight Visual Language models into Kornia in Rust. Recently, Hugging Face released a family of small visual language models (SmolVLM) which can be a game changer for the industry to build applications in embedded devices using such AI models.
     * ***Expected Outcomes:*** The expectation is to implement an API in Rust to integrate the latest SmolVLM model. Evaluate which NN engine suits better for this task, either onnxruntime (via ORT-Pyke) or Candle. It’s expected also to evaluate a native Rust implementation of the model and its feasibility. Tests and benchmarks in both desktop and nvidia jetson are also mandatory as part of the final delivery.
     * ***Resources:***
       * Rust Book: https://doc.rust-lang.org/book/
@@ -44,7 +44,7 @@
     * ***Duration:*** 350 hours
 
 1. ### Pose Estimation algorithms
-     * ***Description:*** This project aims to enhance Kornia-RS's capabilities in 3D registration and pose estimation by implementing and optimizing key algorithms, including:
+     * ***Description:*** This project aims to enhance kornia-rs's capabilities in 3D registration and pose estimation by implementing and optimizing key algorithms, including:
        * Improve existing Iterative Closest Point (ICP) for point cloud alignment by adding Point to Normal loss, or evaluate again KISS-ICP. Additionally, implement Truncated Signed Distance Function (TSDF). 
        * Perspective-n-Point (PnP) and Efficient PnP (EPnP) for camera pose estimation
        * Affine and similarity transformations (e.g., cv2.AffineTransform3D) for rigid and non-rigid transformations
@@ -52,7 +52,7 @@
 
     * ***Expected Outcomes:***
       * A set of efficient, well-tested Rust implementations of the above algorithms
-      * Integration with Kornia-RS for seamless use in robotics, AR, and SLAM applications
+      * Integration with kornia-rs for seamless use in robotics, AR, and SLAM applications
       * Benchmarking and comparison with existing implementations for accuracy and performance
       * Comprehensive documentation and examples
 
