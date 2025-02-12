@@ -8,8 +8,8 @@
 2. [Apriltag and QR code detectors](#apriltag-and-qr-code-detectors)
 3. [Pose Estimation algorithms](#pose-estimation-algorithms)
 4. [Implement GPU image transforms](#implement-gpu-image-transforms)
-5. [Android app to run NN model in GPU](#android-app-to-run-nn-model-in-gpu)
-6. [Implement modular VO Slam API](#implement-of-vo-slam-api)
+5. [Depth Estimation on Android Using Rust](#depth-estimation-on-android-using-rust)
+6. [Implement modular VO Slam API](#implementation-of-vo-slam-api)
 
 ** _projects ideas are ordered by soft priority_
 
@@ -101,7 +101,7 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. ### Implement of VO Slam API
+1. ### Implementation of VO Slam API
      * ***Description:*** This project aims to build a Visual Odometry (VO) SLAM API in Rust for the Kornia-rs ecosystem, focusing first on an RGB-D pipeline (e.g., iPhone LiDAR data + Prompt DepthAnything for high-resolution, accurate depth) and subsequently extending it to monocular-only VO. The implementation should be efficient, dependency-light, and well-suited for real-time or near–real-time robotics and AR/VR use cases.
 
     * ***Expected Outcomes:*** A VO SLAM crate in Rust that is straightforward to integrate with Kornia-rs, starting first with the simpler RGB-D visual odometry pipeline and making progress towards robust monocular visual odometry pipeline in rust.
