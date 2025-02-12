@@ -7,7 +7,7 @@
 1. [Implement modular VO Slam API](#implement-of-vo-slam-api)
 2. [Implement efficient SmolVLM](#implement-efficient-smol-vlm)
 3. [Apriltag and QR code detectors](#apriltag-and-qr-code-detectors)
-4. [Improve ICP algorithm](#improve-icp-algorithm)
+4. [Pose Estimation algorithms](#pose-estimation-algorithms)
 5. [Implement GPU image transforms](#implement-gpu-image-transforms)
 6. [Android app to run NN model in Gpu](#android-app-to-run-nn-model-in-gpu)
 
@@ -102,11 +102,17 @@
     * ***Duration:*** 350 hours
 
 1. ### Implement of VO Slam API
-     * ***Description:*** TODO
-    * ***Expected Outcomes:***
-      * TODO
+     * ***Description:*** This project aims to build a Visual Odometry (VO) SLAM API in Rust for the Kornia-rs ecosystem, focusing first on an RGB-D pipeline (e.g., iPhone LiDAR data + Prompt DepthAnything for high-resolution, accurate depth) and subsequently extending it to monocular-only VO. The implementation should be efficient, dependency-light, and well-suited for real-time or near–real-time robotics and AR/VR use cases.
+
+    * ***Expected Outcomes:*** A VO SLAM crate in Rust that is straightforward to integrate with Kornia-rs, starting first with the simpler RGB-D visual odometry pipeline and making progress towards robust monocular visual odometry pipeline in rust.
+
     * ***Resources:***
-      * TODO
+      * [RGB-D Odometry Open3D](https://www.open3d.org/docs/release/tutorial/pipelines/rgbd_odometry.html)
+      * [Monocular Visual Odometry](https://www.mathworks.com/help/vision/ug/monocular-visual-odometry.html)
+      * [Visual Odometry From Scratch](https://avisingh599.github.io/vision/visual-odometry-full/)
+      * [Global Registration Open3D](https://www.open3d.org/docs/release/tutorial/pipelines/global_registration.html)
+      * [MadPose - Relative Pose Estimation through Affine Corrections of Monocular Depth Priors](https://github.com/MarkYu98/madpose)
+      * [PromptDA - Prompting Depth Anything for 4K Resolution Accurate Metric Depth Estimation](https://github.com/rerun-io/prompt-da)
     * ***Possible Mentors:*** [Pablo Vela](https://github.com/pablovela5620)
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
