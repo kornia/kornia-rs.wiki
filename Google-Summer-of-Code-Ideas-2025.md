@@ -58,9 +58,11 @@
 
     * ***Resources:***
       * Rust Book: https://doc.rust-lang.org/book/
-      * OpenCV’s implementations of PnP, EPnP, and affine transformations
-      * Research papers on pose estimation and 3D alignment
-      * Existing Rust crates for linear algebra and optimization
+      * PNP : https://medium.com/@rashik.shrestha/perspective-n-point-pnp-f2c7dd4ef1ed
+      * EPNP : https://www.tugraz.at/fileadmin/user_upload/Institute/ICG/Images/team_lepetit/publications/lepetit_ijcv08.pdf
+      * ICP: https://manipulation.csail.mit.edu/Fall2020/pset2/pset2_ICP.html
+      * KISS-ICP: https://arxiv.org/abs/2209.15397
+      * TSDF: https://www.open3d.org/docs/0.14.1/tutorial/t_reconstruction_system/integration.html
 
     * ***Possible Mentors:*** [Dmytro Mishkin](https://github.com/ducha-aiki)
     * ***Difficulty:*** Hard
