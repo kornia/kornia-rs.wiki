@@ -5,7 +5,7 @@
 ## Projects Index
 
 1. [Implement efficient SmolVLM](#implement-efficient-smol-vlm)
-2. [Apriltag and QR code detectors](#apriltag-and-qr-code-detectors)
+2. [Apriltag and calibration detectors](#apriltag-and-calibration-detectors)
 3. [Pose Estimation algorithms](#pose-estimation-algorithms)
 4. [Implement GPU image transforms](#implement-gpu-image-transforms)
 5. [Depth Estimation on Android Using Rust](#depth-estimation-on-android-using-rust)
@@ -28,8 +28,8 @@
     * ***Difficulty:*** Medium
     * ***Duration:*** 350 hours
 
-1. ### Apriltag and QR code detectors
-     * ***Description:*** This project aims to implement in Kornia Rust curated detection algorithms useful for localization and calibration purposes. It’s very common to use April tags for camera calibration applications; or QR code detectors for more advanced machine vision applications. In the area of visual localization, common algorithms are FAST (because it is really fast), or ORB. With such methods kornia-rs could be used in many robotics applications together with existing foundational libraries such sophus-rs.
+1. ### Apriltag and calibration detectors
+     * ***Description:*** This project aims to implement in Kornia Rust curated detection algorithms useful for localization and calibration purposes. It’s very common to use April tags for camera calibration applications; or corners detectors for more advanced machine vision applications. In the area of visual localization, common algorithms are FAST (because it is really fast), or ORB. With such methods kornia-rs could be used in many robotics applications together with existing foundational libraries such sophus-rs.
 
     * ***Expected Outcomes:*** Implement efficient CPU versions of the above detectors with proper testing and benchmarking against common libraries such OpenCV or VPI. It’s expected also as part of the delivery to work together with the author of sophus-rs to show an integration of a calibration system using e.g the april tag detector and/or using FAST features for a Visual SLAM implementation.
 
