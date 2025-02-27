@@ -39,7 +39,7 @@
       * Opencv-rs: https://docs.rs/opencv/latest/opencv/
       * Aprilgrid-rs: https://github.com/powei-lin/aprilgrid-rs
       * Sophus-rs: https://github.com/sophus-vision/sophus-rs
-    * ***Possible Mentors:*** [Hauke Strasdat](https://github.com/strasdat)
+    * ***Possible Mentors:*** Edgar Riba. Backup: Hauke or Steven
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
