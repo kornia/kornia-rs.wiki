@@ -6,10 +6,11 @@
 
 1. [Implement efficient SmolVLM](#implement-efficient-smol-vlm)
 2. [Apriltag and calibration detectors](#apriltag-and-calibration-detectors)
-3. [Pose Estimation algorithms](#pose-estimation-algorithms)
-4. [Implement GPU image transforms](#implement-gpu-image-transforms)
-5. [Depth Estimation on Android Using Rust](#depth-estimation-on-android-using-rust)
-6. [Implement modular VO Slam API](#implementation-of-vo-slam-api)
+3. [Pointcloud registration algorithms](#pointcloud-registration-algorithms)
+4. [Pose Estimation algorithms](#pose-estimation-algorithms)
+5. [Implement GPU image transforms](#implement-gpu-image-transforms)
+6. [Depth Estimation on Android Using Rust](#depth-estimation-on-android-using-rust)
+7. [Implement modular VO Slam API](#implementation-of-vo-slam-api)
 
 ** _projects ideas are ordered by soft priority_
 
@@ -43,28 +44,47 @@
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
-1. ### Pose Estimation algorithms
-     * ***Description:*** This project aims to enhance kornia-rs's capabilities in 3D registration and pose estimation by implementing and optimizing key algorithms, including:
-       * Improve existing Iterative Closest Point (ICP) for point cloud alignment by adding Point to Normal loss, or evaluate again KISS-ICP. Additionally, implement Truncated Signed Distance Function (TSDF). 
+1. ### Pointcloud registration algorithms
+     * ***Description:*** This project aims to provide 3D registration capabilities to kornia-rs through pointcloud processing via implement local or global methods such as expanding the family of ICP algorithms with newer state of the art KISS family.
+       * Improve existing Iterative Closest Point (ICP) for point cloud alignment by adding Point to Normal loss, or evaluate again KISS-ICP.
+       * Optional, implement Truncated Signed Distance Function (TSDF).
+       * The implementations should be optimised to use for near real-time systems
+
+    * ***Resources:***
+      * Rust Book: https://doc.rust-lang.org/book/
+      * ICP: https://manipulation.csail.mit.edu/Fall2020/pset2/pset2_ICP.html
+      * KISS-ICP: https://arxiv.org/abs/2209.15397
+      * TSDF: https://www.open3d.org/docs/0.14.1/tutorial/t_reconstruction_system/integration.html
+
+    * ***Possible Mentors:*** Sergey
+    * ***Difficulty:*** Hard
+    * ***Duration:*** 350 hours
+
+1. ### Camera Pose Estimation algorithms
+     * ***Description:*** This project aims to enhance kornia-rs's capabilities in 3D registration and pose estimation by implementing and optimizing key algorithms, including: 
        * Perspective-n-Point (PnP) and Efficient PnP (EPnP) for camera pose estimation
        * Affine and similarity transformations (e.g., cv2.AffineTransform3D) for rigid and non-rigid transformations
-       * Potential optimizations for real-time performance and robustness
+       * Potential optimizations for near real-time performance and robustness
 
     * ***Expected Outcomes:***
       * A set of efficient, well-tested Rust implementations of the above algorithms
       * Integration with kornia-rs for seamless use in robotics, AR, and SLAM applications
-      * Benchmarking and comparison with existing implementations for accuracy and performance
+      * Benchmarking and comparison with existing implementations for accuracy and performance such as Open3D
+      * Comprehensive documentation and examples
+
+    * ***Expected Outcomes:***
+      * A set of efficient, well-tested Rust implementations of the above algorithms
+      * Integration with kornia-rs for seamless use in robotics, AR, and SLAM applications
+      * Benchmarking and comparison with existing implementations for accuracy and performance such as OpenCV
       * Comprehensive documentation and examples
 
     * ***Resources:***
       * Rust Book: https://doc.rust-lang.org/book/
       * PNP : https://medium.com/@rashik.shrestha/perspective-n-point-pnp-f2c7dd4ef1ed
-      * EPNP : https://www.tugraz.at/fileadmin/user_upload/Institute/ICG/Images/team_lepetit/publications/lepetit_ijcv08.pdf
-      * ICP: https://manipulation.csail.mit.edu/Fall2020/pset2/pset2_ICP.html
       * KISS-ICP: https://arxiv.org/abs/2209.15397
       * TSDF: https://www.open3d.org/docs/0.14.1/tutorial/t_reconstruction_system/integration.html
 
-    * ***Possible Mentors:*** [Dmytro Mishkin](https://github.com/ducha-aiki)
+    * ***Possible Mentors:*** [Dmytro Mishkin](https://github.com/ducha-aiki), Daniel Barath
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
@@ -100,7 +120,7 @@
       * ONNX Runtime with Rust Bindings:[ ORT](https://ort.pyke.io/)
       * Depth Estimation Models: [Depth-Anything, MiDaS, etc.]
     * ***Possible Mentors:*** [Christie Jacob](https://github.com/cjpurackal)
-    * ***Difficulty:*** Hard
+    * ***Difficulty:*** Medium
     * ***Duration:*** 350 hours
 
 1. ### Implementation of VO Slam API
