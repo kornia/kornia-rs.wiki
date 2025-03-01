@@ -7,7 +7,7 @@
 1. [Implement efficient SmolVLM](#implement-efficient-smol-vlm)
 2. [Apriltag and calibration detectors](#apriltag-and-calibration-detectors)
 3. [Pointcloud registration algorithms](#pointcloud-registration-algorithms)
-4. [Pose Estimation algorithms](#pose-estimation-algorithms)
+4. [Camera Pose Estimation algorithms](#camera-pose-estimation-algorithms)
 5. [Implement GPU image transforms](#implement-gpu-image-transforms)
 6. [Depth Estimation on Android Using Rust](#depth-estimation-on-android-using-rust)
 7. [Implement modular VO Slam API](#implementation-of-vo-slam-api)
