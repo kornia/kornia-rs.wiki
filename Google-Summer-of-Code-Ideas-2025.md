@@ -100,7 +100,7 @@
       * Nvidia VPI: https://docs.nvidia.com/vpi/index.html
       * Opencv-rs: https://docs.rs/opencv/latest/opencv/
 
-    * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba)
+    * ***Possible Mentors:*** [Edgar Riba](https://github.com/edgarriba); Guillaume (tracel-ai)
     * ***Difficulty:*** Hard
     * ***Duration:*** 350 hours
 
