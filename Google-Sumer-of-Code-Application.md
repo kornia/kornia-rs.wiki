@@ -52,5 +52,5 @@ The Full Program Timeline: https://developers.google.com/open-source/gsoc/timeli
 - [x] **Org Application Deadline** - [ February 11 2025 ] :date: 
 - [x] **Org Notification Date** - [ February 27, 2025 ] :pray: ACCEPTED !!
 - [ ] **Deadline to submit Kornia pre-registration forms** - [ March 24th ]
-- [ ] **Official GSoc contributor application deadline ** - [ April 8th ]
+- [ ] **Official GSoc contributor application deadline** - [ April 8th ]
 
