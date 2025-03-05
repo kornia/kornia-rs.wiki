@@ -18,6 +18,10 @@ _more info:_ https://opensource.googleblog.com/2025/01/google-summer-of-code-202
 9. **IF** you passed this process **THEN** Congratulations!! You're in !! :tada: :fireworks: 
 10. **GO TO** [How do I pass the GSoC evaluations ?](#how-do-i-pass-the-gsoc-evaluations-) :arrow_right: :rocket:
 
+**TIPS:**
+ - We highly recommend that make yourself familiar with the kornia-rs project and [Rust](https://doc.rust-lang.org/book/)
+ - Go through the current issues, find a small [issues](https://github.com/kornia/kornia-rs/issues) to work on and submit a PR
+
 **DISCLAIMERS:**
  - We won't consider any application from a student that hasn't been contacted by a mentor.
  - Projects without a detailed schedule won't be considered. :calendar: 
@@ -44,7 +48,9 @@ The program duration is ~2months; we will be flexible but there are some major [
 
 The Full Program Timeline: https://developers.google.com/open-source/gsoc/timeline
 
-- [ ] **Org Applications Open** - [ January 27, 2025 ] :clapper: :heavy_check_mark:
-- [ ] **Org Application Deadline** - [ February 11 2025 ] :date: 
-- [ ] **Org Notification Date** - [ February 26, 2025 ] :pray:
+- [x] **Org Applications Open** - [ January 27, 2025 ] :clapper: :heavy_check_mark:
+- [x] **Org Application Deadline** - [ February 11 2025 ] :date: 
+- [x] **Org Notification Date** - [ February 27, 2025 ] :pray: ACCEPTED !!
+- [ ] **Deadline to submit Kornia pre-registration forms** - [ March 24th ]
+- [ ] **Official GSoc contributor application deadline ** - [ April 8th ]
 
