@@ -51,6 +51,20 @@ The Full Program Timeline: https://developers.google.com/open-source/gsoc/timeli
 - [x] **Org Applications Open** - [ January 27, 2025 ] :clapper: :heavy_check_mark:
 - [x] **Org Application Deadline** - [ February 11 2025 ] :date: 
 - [x] **Org Notification Date** - [ February 27, 2025 ] :pray: ACCEPTED !!
-- [ ] **Deadline to submit Kornia pre-registration forms** - [ March 24th ]
-- [ ] **Official GSoc contributor application deadline** - [ April 8th ]
+- [x] **Deadline to submit Kornia pre-registration forms** - [ March 24th ]
+- [x] **Official GSoc contributor application deadline** - [ April 8th ]
+- [x] **Org Admins Submit Proposal Rankings** - [ April 29, 2025 ] :bar_chart:
+- [x] **Accepted Contributors Announced** - [ May 8, 2025 ] :tada:
+- [x] **Community Bonding Period** - [ May 8 – June 1, 2025 ] :handshake:
+- [x] **Coding Begins (Start of Program)** - [ June 2, 2025 ] :computer:
+- [x] **Midterm Evaluations Open (12-week standard)** - [ July 14, 2025 ] :hourglass_flowing_sand:
+- [x] **Midterm Evaluations Deadline** - [ July 18, 2025 ] :alarm_clock:
+- [x] **Work Period Continues** - [ July 14 – August 25, 2025 ] :hammer_and_wrench:
+- [ ] **Final Submission Opens (12-week standard)** - [ August 25, 2025 ] :inbox_tray:
+- [ ] **Final Submission Deadline (Contributors)** - [ September 1, 2025 ] :outbox_tray:
+- [ ] **Final Evaluation Deadline (Mentors)** - [ September 8, 2025 ] :clipboard:
+- [ ] **Extended Timeline Coding Continues** - [ September 1 – November 9, 2025 ] :repeat:
+- [ ] **Final Submission Deadline (Extended Projects)** - [ November 10, 2025 ] :outbox_tray:
+- [ ] **Final Evaluation Deadline (Mentors, Extended Projects)** - [ November 17, 2025 ] :clipboard:
+
 
