@@ -1,6 +1,6 @@
 [Originally Posted on adityais.dev](https://adityais.dev/blog/gsoc-2025-report)
 
-This project adds three detection/feature modules to `kornia-rs` ecosystem: a full AprilTag detection, FAST Corner Detector, and an ORB Detector. The implementations are CPU-focused, modular, well-documented, and include examples, tests, and benchmarks.
+This project adds three detection/feature modules to `kornia-rs` ecosystem: a full AprilTag Detector, FAST Corner Detector, and an ORB Detector. The implementations are CPU-focused, modular, well-documented, and include examples, tests, and benchmarks.
 
 ## Goals
 
@@ -23,7 +23,7 @@ An AprilTag is a fiducial marker: a flat, square pattern that encodes a small bi
 
 ![AprilTag Detection output](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/7yqhf3eefpdj9n7qboph.png)
 
-During the first half of the coding period I have mainly worked on creating [`kornia-apriltag`](https://github.com/kornia/kornia-rs/tree/main/crates/kornia-apriltag) crate that focuses on AprilTag Detection. It breaks down the entire decoding pipeline in the following steps:
+During the first half of the coding period, I primarily worked on creating the [`kornia-apriltag`](https://github.com/kornia/kornia-rs/tree/main/crates/kornia-apriltag) crate that focuses on AprilTag Detection. It breaks down the entire decoding pipeline in the following steps:
 
 1. Adaptive Threshold
 2. Connected Components (aka Union Find)
@@ -68,7 +68,7 @@ ORB (Oriented FAST and Rotated BRIEF) is a feature detection and description alg
 
 ![ORB Detector on live webcam feed and a static image](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/9zee62hsba2wqwut3d3a.png)
 
-The second half of the coding period, I worked on implementing ORB Detector in [`kornia-imgproc`](https://github.com/kornia/kornia-rs/tree/main/crates/kornia-imgproc) crate.
+The second half of the coding period, I implemented an ORB Detector in the [`kornia-imgproc`](https://github.com/kornia/kornia-rs/tree/main/crates/kornia-imgproc) crate.
 
 ```rust
 use kornia_imgproc::features::*;
@@ -178,10 +178,10 @@ The following is the list of all the PR/Issue(s) created by me during the GSoC C
 
 ## Challenges faced
 
-- My University end-term exams overlapped the first half of the coding period and it seemed to me it would be difficult to find time. But I was totally wrong, I ended up enjoying April Tags, and learning new things that I gave more and more time to it.
+- My university end-term exams overlapped with the first half of the coding period, and I initially expected this to limit my time. In practice, I became more interested in AprilTags and allocated increasing effort to the project.
 
 - Since `kornia-rs` is a low-level Computer Vision library, I need to understand the algorithms/detectors that I implemented well. But the issue was that I was in my 2nd semester and core computer science stuff starts from 3rd semester in my university. Luckily I understood the papers well and understood the code of existing implementations which made it slightly easier.
 
 ## Learning Outcomes
 
-I learned a lot during these 3 months and had a lot of new experiences. Before this I have never worked in a team, only solo-projects and occasional Open Source contributions. But during this time, we had weekly sync and regular conversation of what and how to do the next thing. It was truly a wonderful experience.
+I learned a lot during these 3 months and had a lot of new experiences. Prior to this, I had not worked in a team; my experience was primarily solo projects and occasional open-source contributions. But during this time, we had weekly sync and regular conversation of what and how to do the next thing. It was truly a wonderful experience.
