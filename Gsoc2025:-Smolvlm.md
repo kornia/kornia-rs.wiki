@@ -38,3 +38,5 @@ Links to PRs
 Insights (validations)
 
 future work (SmolVLM2, flash_attention, better implementations, quantization, more testing on Jetson)
+
+this project will continue to end of september
