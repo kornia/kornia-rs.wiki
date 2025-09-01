@@ -1,8 +1,11 @@
 # Introduction
-What is SmolVLM?
+What is [SmolVLM](https://huggingface.co/blog/smolvlm)?
 
-Why in Rust? (fast, safe, secure, modern)
-Giving users an option to utilize the latest models on Rust for various edge computing or IoT use cases.
+It is a vision-language model (i.e., a specific kind of multi-modal model) that is capable to ground visual information into text, allowing users to upload images and have an LLM agent reason _with_ it. There's an endless possibilities of what VLMs can be used for, but a lot of places has covered it in great details, so why another VLM?
+
+And why Rust?
+
+Lately, Rust has been gaining prominence in robotics where strict memory requirement, safety guarantee, and fast performance are required. We see that SmolVLM, with it's low VRAM requirement (in practice, needs at most about 6GB), it can be utilized on embedded devices easily (e.g., IoT) to bring VLMs into a more physical/immersive way with humans.
 
 # Demos
 
