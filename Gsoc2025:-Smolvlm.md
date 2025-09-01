@@ -6,16 +6,32 @@ Giving users an option to utilize the latest models on Rust for various edge com
 
 # Demos
 
-Example #1 (basic)
-Example #2 (conversational)
-Example #3 (video)
+Example #1 (basic) <link>
+
+Example #2 (conversational) <link>
+
+Example #3 (video) <link>
 
 # Evaluations
 
 Benchmarks, improvements still need to be made
 
-Speed
+Score:
+|Benchmark|`kornia-rs`|`transformer`|
+|-|-|-|
+|MMStar|0.5? | |
+|CCBench| | |
+
+Avg. Speed:
+|Benchmark|`kornia-rs`|`transformer`|
+|-|-|-|
+|MMStar| 0.5? it./s| |
+|CCBench| | |
 
 # Conclusion
 
-Insights & future work (SmolVLM2, flash_attention, better implementations, quantization, more testing on Jetson)
+Links to PRs
+
+Insights (validations)
+
+future work (SmolVLM2, flash_attention, better implementations, quantization, more testing on Jetson)
