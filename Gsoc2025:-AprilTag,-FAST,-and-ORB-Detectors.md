@@ -32,7 +32,7 @@ During the first half of the coding period I have mainly worked on creating [`ko
 5. Tag Decoding
 
 
-The API of `kornia-apriltag` is a well documented crate which is easy to use while being super customizable. The following code snippets is the easiest way to use the crate.
+The API of `kornia-apriltag` is a well documented crate which is easy to use while being super customizable. The following code snippet is the easiest way to use the crate:
 
 ```rust
 use kornia_apriltag::*;
@@ -70,7 +70,34 @@ ORB (Oriented FAST and Rotated BRIEF) is a feature detection and description alg
 
 The second half of the coding period, I worked on implementing ORB Detector in [`kornia-imgproc`](https://github.com/kornia/kornia-rs/tree/main/crates/kornia-imgproc) crate.
 
-// TODO: Add more context
+```rust
+use kornia_imgproc::features::*;
+
+let mut orb_detector = OrbDetector::new(OrbDetectorConfig::default(), image.size())?;
+
+orb_detector.detect(&image)?;
+let (descriptors, _) = orb_detector.extract(&image)?;
+let Detection { keypoints, .. } = orb_detector.get_detection();
+```
+
+The matching of the descriptors is also as simple as the detection:
+
+```rust
+// Your detection logic
+
+let matches = match_descriptors(&first_descriptors, &second_descriptors, None, true, None);
+
+// let's plot them
+let mut coords = Vec::new();
+for &(i1, i2) in matches.iter() {
+    let kp1 = &keypoints1[i1];
+    let kp2 = &keypoints2[i2];
+
+    coords.push([kp1, kp2]);
+}
+
+// Your plotting logic
+```
 
 PRs associated: [#457 (UNDER REVIEW)](https://github.com/kornia/kornia-rs/pull/457)
 
@@ -84,7 +111,7 @@ PRs associated: [#457 (UNDER REVIEW)](https://github.com/kornia/kornia-rs/pull/4
 
 FAST (Features from Accelerated Segment Test) is a high-speed corner detector. For each candidate pixel, FAST compares the intensities of a circle of surrounding pixels to the center pixel. If a contiguous arc of pixels is all brighter (or all darker) than the center by a threshold, then the pixel is classified as a corner.
 
-![Key points identified FAST Corner Detector](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/57ov7kw8i4zcllip783t.png)
+![Key points identified by FAST Corner Detector](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/57ov7kw8i4zcllip783t.png)
 
 During the second half of the coding period while implementing ORB Detector I needed complete implementation of FAST corner detector. So, I implemented a newer complete version of FAST Corner detector in [`kornia-imgproc`](https://github.com/kornia/kornia-rs/tree/main/crates/kornia-imgproc) crate.
 
@@ -116,6 +143,7 @@ The following is the list of all the PR/Issue(s) created by me during the GSoC C
 
 - `AprilTag`
 - `ORB Detector`
+- `FAST Detector`
 - `Other`
 
 </details>
@@ -144,7 +172,7 @@ The following is the list of all the PR/Issue(s) created by me during the GSoC C
 |20.| Aug 2 | Add Image downscaling support in AprilTag Detection | PR | AprilTag | [#444](https://github.com/kornia/kornia-rs/pull/444) |
 |21.| Aug 27 | Implement ORB Detector | PR | ORB Detector | [#457](https://github.com/kornia/kornia-rs/pull/457) |
 |22.| Aug 28 | Add benchmark aprilgrid-rs | PR | AprilTag | [#458](https://github.com/kornia/kornia-rs/pull/458) |
-|23.| Aug 29 | Implement newer FAST Corner Detector | PR | Other | [#460](https://github.com/kornia/kornia-rs/pull/460) |
+|23.| Aug 29 | Implement newer FAST Corner Detector | PR | FAST Detector | [#460](https://github.com/kornia/kornia-rs/pull/460) |
 |24.| Aug 30 | Add Gaussian Blur support for u8 images | Issue | Other | [#461](https://github.com/kornia/kornia-rs/issues/461) |
 |25.| Aug 30 | Add HarrisResponse support for u8 images | Issue | Other | [#462](https://github.com/kornia/kornia-rs/issues/462) |
 
