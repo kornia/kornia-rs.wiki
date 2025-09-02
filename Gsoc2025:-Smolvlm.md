@@ -31,11 +31,13 @@ Avg. Speed:
 |MMStar| 0.5? it./s| |
 |CCBench| | |
 
-# Conclusion
+# Conclusion & Insights
 
 Links to PRs
 
-Insights (validations, ort didn't work at the end, stuck with candles :smiley: )
+Validating the `Linear` layers and the `LayerNorm` layers between PyTorch and [candle](https://github.com/huggingface/candle) showed there are some unavoidable errors in the produced activations.
+
+Insights (validations, ort didn't work at the end in rust (due to missing implementation of some operation and still relying on candle), stuck with candles :smiley: )
 
 future work (SmolVLM2, flash_attention, better implementations, quantization, more testing on Jetson)
 
