@@ -13,10 +13,10 @@ Lately, Rust has been gaining prominence in robotics where strict memory require
 
 ## Basic Example
 
-## Live Video Feed Example (video link)
+## Live Video Feed Example [[HD Video]](https://youtu.be/wvOMlx_NvdQ) [Code]
 ![demo_video_feed](https://github.com/user-attachments/assets/384ae9d2-a78b-4748-a2b5-ef05ef006621)
 
-## Conversational Example (video link)
+## Conversational Example [[HD Video]](https://youtu.be/1OrXQaCoXMI) [Code]
 ![demo_convo](https://github.com/user-attachments/assets/b60b0328-13a7-4b46-b499-3d1aa1dcb1a9)
 
 # Evaluations
