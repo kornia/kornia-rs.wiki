@@ -1,3 +1,5 @@
+# 🚧🚧 Under Construction 🚧🚧
+
 # Introduction
 What is [SmolVLM](https://huggingface.co/blog/smolvlm)?
 
@@ -9,11 +11,13 @@ Lately, Rust has been gaining prominence in robotics where strict memory require
 
 # Demos
 
-Example #1 (basic) <link>
+## Basic Example
 
-Example #2 (conversational) <link>
+## Live Video Feed Example (video link)
+![demo_video_feed](https://github.com/user-attachments/assets/384ae9d2-a78b-4748-a2b5-ef05ef006621)
 
-Example #3 (video) <link>
+## Conversational Example (video link)
+![demo_convo](https://github.com/user-attachments/assets/b60b0328-13a7-4b46-b499-3d1aa1dcb1a9)
 
 # Evaluations
 
