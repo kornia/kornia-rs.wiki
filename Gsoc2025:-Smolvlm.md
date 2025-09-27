@@ -11,12 +11,12 @@ Lately, Rust has been gaining prominence in robotics where strict memory require
 
 # Demos
 
-## Basic Example
+## Basic Example [[Code]](https://github.com/kornia/kornia-rs/tree/main/examples/smol_vlm)
 
-## Live Video Feed Example [[HD Video]](https://youtu.be/wvOMlx_NvdQ) [Code]
+## Live Video Feed Example [[HD Video]](https://youtu.be/wvOMlx_NvdQ) [[Code]](https://github.com/kornia/kornia-rs/tree/main/examples/smol_vlm_convo)
 ![demo_video_feed](https://github.com/user-attachments/assets/384ae9d2-a78b-4748-a2b5-ef05ef006621)
 
-## Conversational Example [[HD Video]](https://youtu.be/1OrXQaCoXMI) [Code]
+## Conversational Example [[HD Video]](https://youtu.be/1OrXQaCoXMI) [[Code]](https://github.com/kornia/kornia-rs/tree/main/examples/smol_vlm_video)
 ![demo_convo](https://github.com/user-attachments/assets/b60b0328-13a7-4b46-b499-3d1aa1dcb1a9)
 
 # Evaluations
