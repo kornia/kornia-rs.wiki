@@ -33,14 +33,15 @@ Select Overall Score:
 |SEEDBench2_Plus| | |
 |POPE| | |
 
-# Conclusion & Insights
-
-Links to PRs
+# Validation Insights
 
 Validating the `Linear` layers and the `LayerNorm` layers between PyTorch and [candle](https://github.com/huggingface/candle) showed there are some unavoidable errors in the produced activations.
 
 Insights (validations, ort didn't work at the end in rust (due to missing implementation of some operation and still relying on candle), stuck with candles :smiley: )
 
-future work (SmolVLM2, flash_attention, better implementations, quantization, more testing on Jetson)
+# Conclusion
 
-this project will continue to end of September
+Links to PRs
+
+
+future work (SmolVLM2, flash_attention, better implementations, quantization, more testing on Jetson)
