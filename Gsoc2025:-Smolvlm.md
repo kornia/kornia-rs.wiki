@@ -35,9 +35,19 @@ Select Overall Score:
 
 # Validation Insights
 
+We ran some layer validations to check within the layers where the errors are coming from. We also tried other backends but `candle` is the only package that is able to run `smolvlm`.
+
+## Candle (the only choice)
+
 Validating the `Linear` layers and the `LayerNorm` layers between PyTorch and [candle](https://github.com/huggingface/candle) showed there are some unavoidable errors in the produced activations.
 
-Insights (validations, ort didn't work at the end in rust (due to missing implementation of some operation and still relying on candle), stuck with candles :smiley: )
+## Ort
+
+Ort is Rust's ONNX runtime. However, there were some missing implementation of some operations, preventing `smolvlm` from running.
+
+## Candle-onnx
+
+This package looks promising at first, but it still relies the same underlying `candle` package, so even if it did work, we would still run into the same diverging activation from various issues like the order of arithmetic operations. Unfortunately, it ran into the same problem with some layers not supported.
 
 # Conclusion
 
