@@ -35,11 +35,16 @@ Select Overall Score:
 
 # Validation Insights
 
-We ran some layer validations to check within the layers where the errors are coming from. We also tried other backends but `candle` is the only package that is able to run `smolvlm`.
+We ran some layer validations to check within the layers where the errors are coming from. We also tried other backends but `candle` is the only package that is able to run `smolvlm`. We did try testing with `f32` but the same activation divergence were still present.
 
 ## Candle (the only choice)
 
-Validating the `Linear` layers and the `LayerNorm` layers between PyTorch and [candle](https://github.com/huggingface/candle) showed there are some unavoidable errors in the produced activations.
+
+1. Language activations + Logits divergence
+2. Validating the `Linear` layers and the `LayerNorm` layers between PyTorch and [candle](https://github.com/huggingface/candle) showed there are some unavoidable errors in the produced activations.
+2. Vision activations divergence
+- Include spatial errors (GIF of it across layers)?
+4. Image resize filtering error (huge impact)
 
 ## Ort
 
@@ -49,7 +54,7 @@ Ort is Rust's ONNX runtime. However, there were some missing implementation of s
 
 This package looks promising at first, but it still relies the same underlying `candle` package, so even if it did work, we would still run into the same diverging activation from various issues like the order of arithmetic operations. Unfortunately, it ran into the same problem with some layers not supported.
 
-# Conclusion
+# Conclusion + Future work
 
 Links to PRs
 
