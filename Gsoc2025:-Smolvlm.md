@@ -71,21 +71,20 @@ We have so far only checked against the decoder layers, but what about the visio
 What has been consistent across the depth is the stable activations over a small patches in a grid-like fashion. Recall that these are reconstructed activations, so, in reality, all these patches likely come from the same regions across batches (unconfirmed). We are not sure why this is the case and it could be the visual transformer's version of attention sink, which is talked more in the language models [here](https://arxiv.org/pdf/2504.02732). 
 
 <img width="1000" height="516.7464114832536" alt="b" src="https://github.com/user-attachments/assets/282f4c96-2532-43ad-a186-9e77123648ff" />
-)
 
 Reference image:
 
 <img width="400" height="225" alt="IMG_8750" src="https://github.com/user-attachments/assets/04907f74-a65a-43ab-8328-ffcc0bb9214a" />
 
 ### 4. Image resize filtering error
- (huge impact)
 
+This was an implementation oversight, where just swapping the interpolation to the lanczos (used by the original smolvlm) actually got us closer to our baseline result by 87.5% based on CCBench. But even when using the same exact resize filters, some error were still present which we believe where most of the remaining error remains. We even checked Rust's fast_image_resize crate code and Python's PIL implementation of lanczos and there doesn't seem to much difference, other than different numerical backend of course.
 
-#### Bilinear interpolation
+#### Bilinear interpolation (MSE Pixel-wise loss)
 
 <img width="800" height="655.9215136650315" alt="bilinear_filter" src="https://github.com/user-attachments/assets/8b287b46-bc08-4f36-ba25-e589e74fe249" />
 
-#### Lanczos interpolation
+#### Lanczos interpolation (MSE Pixel-wise loss)
 
 <img width="760" height="659.9154929577464" alt="lanczos_filter" src="https://github.com/user-attachments/assets/339ed516-0581-44cd-9581-623dd07a4248" />
 
@@ -96,7 +95,7 @@ Reference image:
 
 ## Ort
 
-Ort is Rust's ONNX runtime. However, there were some missing implementation of some operations, preventing `smolvlm` from running.
+Ort is the ONNX runtime for Rust. However, there were some missing implementation of some operations, preventing `smolvlm` from running.
 
 ## Candle-onnx
 
@@ -106,5 +105,4 @@ This package looks promising at first, but it still relies the same underlying `
 
 Links to PRs
 
-
-future work (SmolVLM2, flash_attention, better implementations, quantization, more testing on Jetson, three-way testing
+In the near future, we would like to implement SmolVLM2 along with video understanding functionalities and perhaps better integration with inference-time improvements such as flash attention and quantization. Additionally, testing this on Jetson to see how it fairs in robotics. Three-way testing on individual layers to see where the numerical precision errors are coming from.
