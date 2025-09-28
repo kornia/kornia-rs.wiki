@@ -28,8 +28,6 @@ Select Overall Score:
 |-|-|-|
 |MMStar|0.5? | |
 |CCBench| | |
-|AI2D_TEST| | |
-|COCO_VAL| | |
 |SEEDBench2_Plus| | |
 |POPE| | |
 
