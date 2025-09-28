@@ -99,7 +99,7 @@ Ort is the ONNX runtime for Rust. However, there were some missing implementatio
 
 This package looks promising at first, but it still relies the same underlying `candle` package, so even if it did work, we would still run into the same diverging activation from various issues like the order of arithmetic operations. Unfortunately, it ran into the same problem with some layers not supported.
 
-# Conclusion + Future work
+# Conclusion & Future work
 
 In the near future, we would like to implement SmolVLM2 along with video understanding functionalities and perhaps better integration with inference-time improvements such as flash attention and quantization. Additionally, testing this on Jetson to see how it fairs in robotics. Three-way testing on individual layers to better understand where the numerical precision errors are coming from and whether it is just Rust's numerical backend.
 
