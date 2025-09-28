@@ -21,7 +21,7 @@ Lately, Rust has been gaining prominence in robotics where strict memory require
 
 # Evaluations
 
-Benchmarks, improvements still need to be made
+Some results show the original implementation (Python) still performs better, and in some cases, our implementation were better by a bit or by a lot (OCRBench). This really shows the difficulty in keeping activations consistent across numerical backends. The interesting part with the OCRBench tells us that SmolVLM, the original implementation, still has the potential to be trained on more data to find more optimal weights, or a low-level reshuffling of operations might even yield better results. Regardless, to further stabilize the results for sake of consistency with the original implementation has a diminishing return at this point, which we will relegate to our future work.
 
 Select comparisons:
 <img width="1123.109243697479" height="600" alt="all" src="https://github.com/user-attachments/assets/b0032978-7c04-444c-bf56-44584b5d07c8" />
@@ -103,6 +103,11 @@ This package looks promising at first, but it still relies the same underlying `
 
 # Conclusion + Future work
 
-Links to PRs
+In the near future, we would like to implement SmolVLM2 along with video understanding functionalities and perhaps better integration with inference-time improvements such as flash attention and quantization. Additionally, testing this on Jetson to see how it fairs in robotics. Three-way testing on individual layers to better understand where the numerical precision errors are coming from and whether it is just Rust's numerical backend.
 
-In the near future, we would like to implement SmolVLM2 along with video understanding functionalities and perhaps better integration with inference-time improvements such as flash attention and quantization. Additionally, testing this on Jetson to see how it fairs in robotics. Three-way testing on individual layers to see where the numerical precision errors are coming from.
+Link to my merged [PRs](https://github.com/kornia/kornia-rs/pulls?q=is%3Apr+author%3Aandrew-shc).
+
+PR network history:
+
+<img width="500" height="677.925" alt="screenshot_20250928-130244" src="https://github.com/user-attachments/assets/f95e5df7-389b-4007-a8ae-47118dc516fe" />
+
