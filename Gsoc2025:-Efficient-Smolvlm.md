@@ -1,5 +1,3 @@
-# 🚧🚧 Under Construction 🚧🚧
-
 # Introduction
 What is [SmolVLM](https://huggingface.co/blog/smolvlm)?
 
