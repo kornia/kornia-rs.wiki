@@ -57,4 +57,4 @@ This package looks promising at first, but it still relies the same underlying `
 Links to PRs
 
 
-future work (SmolVLM2, flash_attention, better implementations, quantization, more testing on Jetson)
+future work (SmolVLM2, flash_attention, better implementations, quantization, more testing on Jetson, three-way testing)
