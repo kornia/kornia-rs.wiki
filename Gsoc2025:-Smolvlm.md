@@ -56,8 +56,10 @@ future work (SmolVLM2, flash_attention, better implementations, quantization, mo
 <img width="1463" height="756" alt="b" src="https://github.com/user-attachments/assets/282f4c96-2532-43ad-a186-9e77123648ff" />
 )
 <img width="1480" height="989" alt="decoder_generation_layer_error_history" src="https://github.com/user-attachments/assets/509cb4cf-7119-4f81-9b1d-1281d7139986" />
-![IMG_8750](https://github.com/user-attachments/assets/04907f74-a65a-43ab-8328-ffcc0bb9214a)
-<img width="400" height="400" alt="source" src="https://github.com/user-attachments/assets/7543fc52-b23f-4986-9407-27505bd8da5f" />
+![]()
+<img width="400" height="711.111111" alt="IMG_8750" src="https://github.com/user-attachments/assets/04907f74-a65a-43ab-8328-ffcc0bb9214a" />
+
+<img width="400" height="400" alt="source2" src="https://github.com/user-attachments/assets/7543fc52-b23f-4986-9407-27505bd8da5f" />
 
 <img width="800" height="655.9215136650315" alt="bilinear_filter" src="https://github.com/user-attachments/assets/8b287b46-bc08-4f36-ba25-e589e74fe249" />
 <img width="760" height="659.9154929577464" alt="lanczos_filter" src="https://github.com/user-attachments/assets/339ed516-0581-44cd-9581-623dd07a4248" />
