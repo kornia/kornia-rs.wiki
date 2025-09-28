@@ -62,11 +62,13 @@ Because of this, we wanted to focus on making sure the outputs are consistent fo
   ❌ test_48: MSE=0.0000000000824194, MAE=0.00000633 (dims: 512x1024, dtype: F32, device: Cpu)
   ❌ test_49: MSE=0.0000000003840639, MAE=0.00001534 (dims: 2048x256, dtype: F32, device: Cpu)
 ```
-All tests failed (we expected MSE to be 0.0). It is ambitious, but it makes sense if we use the CUDA the exactly the same way as PyTorch. 
+All tests failed. We expected MSE to be 0.0, which is ambitious in hindsight, but it makes sense if we use the CUDA the exactly the same way as PyTorch.
 
 ### 3. Vision activations divergence
 
-We have so far only checked against the decoder layers, but what about the vision encoder layers? We un-batched the activations and from its sequential order, we reconstructed its activation as an image to report the errors in a more intuitive, spatial way.
+We have so far only checked against the decoder layers, but what about the vision encoder layers? We un-batched the activations and from its sequential order, we reconstructed its activation as an image to report the errors in a more intuitive, spatial way. Given a few snapshots between the encoder layers, we can actually see that the regions of images with more interesting features (e.g., texts, plastic bags, borders) slowly increased in error, but boring features like the solid color of the whiteboard actually increased more in error over depth. It is almost as if the encoder is able to output *a more stable activation over interesting cues but more unstable activations over a lack of interesting cues.*
+
+What has been consistent across the depth is the stable activations over a small patches in a grid-like fashion. Recall that these are reconstructed activations, so, in reality, all these patches likely come from the same regions across batches (unconfirmed). We are not sure why this is the case and it could be the visual transformer's version of attention sink, which is talked more in the language models [here](https://arxiv.org/pdf/2504.02732). 
 
 <img width="1000" height="516.7464114832536" alt="b" src="https://github.com/user-attachments/assets/282f4c96-2532-43ad-a186-9e77123648ff" />
 )
