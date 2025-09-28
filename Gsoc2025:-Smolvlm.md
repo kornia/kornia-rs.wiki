@@ -23,13 +23,14 @@ Lately, Rust has been gaining prominence in robotics where strict memory require
 
 Benchmarks, improvements still need to be made
 
-Select Overall Score:
+Select comparisons:
 |Benchmark|`kornia-rs`|`transformer`|
 |-|-|-|
 |MMStar|0.5? | |
 |CCBench| | |
 |SEEDBench2_Plus| | |
 |POPE| | |
+|OCRBench| | |
 
 # Validation Insights
 
