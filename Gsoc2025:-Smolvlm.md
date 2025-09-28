@@ -53,11 +53,10 @@ Links to PRs
 
 
 future work (SmolVLM2, flash_attention, better implementations, quantization, more testing on Jetson, three-way testing
-<img width="1463" height="756" alt="b" src="https://github.com/user-attachments/assets/282f4c96-2532-43ad-a186-9e77123648ff" />
+<img width="1000" height="516.7464114832536" alt="b" src="https://github.com/user-attachments/assets/282f4c96-2532-43ad-a186-9e77123648ff" />
 )
-<img width="1480" height="989" alt="decoder_generation_layer_error_history" src="https://github.com/user-attachments/assets/509cb4cf-7119-4f81-9b1d-1281d7139986" />
-![]()
-<img width="400" height="711.111111" alt="IMG_8750" src="https://github.com/user-attachments/assets/04907f74-a65a-43ab-8328-ffcc0bb9214a" />
+<img width="1000" height="668.2432432432432" alt="decoder_generation_layer_error_history" src="https://github.com/user-attachments/assets/509cb4cf-7119-4f81-9b1d-1281d7139986" />
+<img width="400" height="225" alt="IMG_8750" src="https://github.com/user-attachments/assets/04907f74-a65a-43ab-8328-ffcc0bb9214a" />
 
 <img width="400" height="400" alt="source2" src="https://github.com/user-attachments/assets/7543fc52-b23f-4986-9407-27505bd8da5f" />
 
