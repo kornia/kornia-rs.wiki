@@ -24,7 +24,7 @@ Lately, Rust has been gaining prominence in robotics where strict memory require
 Benchmarks, improvements still need to be made
 
 Select comparisons:
-<img width="1784" height="952" alt="all" src="https://github.com/user-attachments/assets/b0032978-7c04-444c-bf56-44584b5d07c8" />
+<img width="1123.109243697479" height="600" alt="all" src="https://github.com/user-attachments/assets/b0032978-7c04-444c-bf56-44584b5d07c8" />
 
 # Validation Insights
 
