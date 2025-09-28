@@ -33,11 +33,27 @@ We ran some layer validations to check within the layers where the errors are co
 ## Candle (the only choice)
 
 
-### 1. Language activations + Logits divergence
+### 1. Decoder activations and output logits divergence
+
+The biggest insight from this is that deeper the layer the activation go, the more the error accrues, but sort of resets since final operation to (deterministically) get the token with the highest logit rarely changes. So, it would be a bit random (?) since at some generation time, the activation could diverge a lot, producing a largest logit at a different token. This would have a domino effect on later generation, which at that point will always show an high error since the given prompt (cycled back from response of previous iterations) are different.
+
+Additionally, we noticed the layer norms (RMS norm) actually *reduced* the error, reinforcing the idea that normalization consistently offers numerical stability on different numerical backends like here (e.g., cudarc vs PyTorch). All other layers, especially the MLP layers, increases numerical errors more than what the layer norms can reduce, which, unfortunately, results in a slow rise in error over depth.
+
+An image of error between each sub-layers (grouped into macro layers) and over tokens. Each macro layer's output activation error is subdivided in the following order:
+1. input RMS Norm
+2. self-attention
+3. post RMS norm
+4. MLP gate
+5. MLP activation function
+6. MLP down projection
+7. MLP up projection
+8. the overall final sub-layer of that macro layer.
 
 <img width="1000" height="668.2432432432432" alt="decoder_generation_layer_error_history" src="https://github.com/user-attachments/assets/509cb4cf-7119-4f81-9b1d-1281d7139986" />
 
-### 2. Validating the `Linear` layers and the `LayerNorm` layers between PyTorch and [candle](https://github.com/huggingface/candle) showed there are some unavoidable errors in the produced activations.
+### 2. Linear layers
+
+Because of this, we wanted to focus on making sure the outputs are consistent for specific layers such as `Linear` and `LayerNorm` between PyTorch and [candle](https://github.com/huggingface/candle). Unfortunately, the error is still present in small traces which can quickly balloon over depth. There is more research to be done on whether this is the primary cause of logits divergence since the error is quite small compared to what we discussed about on the previous section. Additionally, we couldn't improve this MSE because we were not able to find the C source of the linear layer from PyTorch. This is so we can make sure the order of operations are same and any extra/missing library calls are accounted for.
 
 ```
   ❌ test_0: MSE=0.0000000004096404, MAE=0.00001550 (dims: 2048x256, dtype: F32, device: Cpu)
@@ -46,19 +62,34 @@ We ran some layer validations to check within the layers where the errors are co
   ❌ test_48: MSE=0.0000000000824194, MAE=0.00000633 (dims: 512x1024, dtype: F32, device: Cpu)
   ❌ test_49: MSE=0.0000000003840639, MAE=0.00001534 (dims: 2048x256, dtype: F32, device: Cpu)
 ```
+All tests failed (we expected MSE to be 0.0). It is ambitious, but it makes sense if we use the CUDA the exactly the same way as PyTorch. 
 
 ### 3. Vision activations divergence
+
+We have so far only checked against the decoder layers, but what about the vision encoder layers? We un-batched the activations and from its sequential order, we reconstructed its activation as an image to report the errors in a more intuitive, spatial way.
+
 <img width="1000" height="516.7464114832536" alt="b" src="https://github.com/user-attachments/assets/282f4c96-2532-43ad-a186-9e77123648ff" />
 )
 
+Reference image:
+
 <img width="400" height="225" alt="IMG_8750" src="https://github.com/user-attachments/assets/04907f74-a65a-43ab-8328-ffcc0bb9214a" />
 
-### 4. Image resize filtering error (huge impact)
+### 4. Image resize filtering error
+ (huge impact)
 
-<img width="400" height="400" alt="source2" src="https://github.com/user-attachments/assets/7543fc52-b23f-4986-9407-27505bd8da5f" />
+
+#### Bilinear interpolation
 
 <img width="800" height="655.9215136650315" alt="bilinear_filter" src="https://github.com/user-attachments/assets/8b287b46-bc08-4f36-ba25-e589e74fe249" />
+
+#### Lanczos interpolation
+
 <img width="760" height="659.9154929577464" alt="lanczos_filter" src="https://github.com/user-attachments/assets/339ed516-0581-44cd-9581-623dd07a4248" />
+
+#### Reference image:
+
+<img width="400" height="400" alt="source2" src="https://github.com/user-attachments/assets/7543fc52-b23f-4986-9407-27505bd8da5f" />
 
 
 ## Ort
