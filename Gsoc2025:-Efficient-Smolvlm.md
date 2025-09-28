@@ -5,7 +5,7 @@ It is a vision-language model (i.e., a specific kind of multi-modal model) that 
 
 And why Rust?
 
-Lately, Rust has been gaining prominence in robotics where strict memory requirement, safety guarantee, and fast performance are required. We see that SmolVLM, with it's low VRAM requirement (in practice, needs at most about 6GB), it can be utilized on embedded devices easily (e.g., Jetson Nano) to bring VLMs into a more physical/immersive way with humans.
+Lately, Rust has been gaining prominence in robotics where strict memory requirement, safety guarantee, and fast performance are required. We see that SmolVLM, with it's low VRAM requirement (in practice, needs at most about 6GB), it can be utilized on embedded devices easily (e.g., Jetson Nano) to bring VLMs into a more physical, interactable way with people.
 
 # Demos
 
