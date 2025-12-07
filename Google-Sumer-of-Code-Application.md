@@ -60,11 +60,11 @@ The Full Program Timeline: https://developers.google.com/open-source/gsoc/timeli
 - [x] **Midterm Evaluations Open (12-week standard)** - [ July 14, 2025 ] :hourglass_flowing_sand:
 - [x] **Midterm Evaluations Deadline** - [ July 18, 2025 ] :alarm_clock:
 - [x] **Work Period Continues** - [ July 14 – August 25, 2025 ] :hammer_and_wrench:
-- [ ] **Final Submission Opens (12-week standard)** - [ August 25, 2025 ] :inbox_tray:
-- [ ] **Final Submission Deadline (Contributors)** - [ September 1, 2025 ] :outbox_tray:
-- [ ] **Final Evaluation Deadline (Mentors)** - [ September 8, 2025 ] :clipboard:
-- [ ] **Extended Timeline Coding Continues** - [ September 1 – November 9, 2025 ] :repeat:
-- [ ] **Final Submission Deadline (Extended Projects)** - [ November 10, 2025 ] :outbox_tray:
-- [ ] **Final Evaluation Deadline (Mentors, Extended Projects)** - [ November 17, 2025 ] :clipboard:
+- [x] **Final Submission Opens (12-week standard)** - [ August 25, 2025 ] :inbox_tray:
+- [x] **Final Submission Deadline (Contributors)** - [ September 1, 2025 ] :outbox_tray:
+- [x] **Final Evaluation Deadline (Mentors)** - [ September 8, 2025 ] :clipboard:
+- [x] **Extended Timeline Coding Continues** - [ September 1 – November 9, 2025 ] :repeat:
+- [x] **Final Submission Deadline (Extended Projects)** - [ November 10, 2025 ] :outbox_tray:
+- [x] **Final Evaluation Deadline (Mentors, Extended Projects)** - [ November 17, 2025 ] :clipboard:
 
 
