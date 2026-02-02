@@ -60,7 +60,9 @@ Implement GPU kernels for core tensor ops and image processing transforms in Rus
 - kornia-rs repository: https://github.com/kornia/kornia-rs
 
 **Possible Mentors**: Edgar Riba, Jian Shi, Christie Purackal
+
 **Difficulty**: Hard
+
 **Duration**: 350 hours
 
 ---
@@ -82,7 +84,9 @@ Bring more vision-language models from kornia (PyTorch) into kornia-rs and deliv
 - kornia-rs repository: https://github.com/kornia/kornia-rs
 
 **Possible Mentors**: Edgar Riba,  Miquel Farré
+
 **Difficulty**: Medium–Hard
+
 **Duration**: 350 hours
 
 ---
@@ -102,7 +106,9 @@ Formalize and extend our kornia-SLAM crate within kornia-rs and implement a base
 
 
 **Possible Mentors**: Christie Purackal, Dmytro Mishkin, Edgar Riba
+
 **Difficulty**: Hard
+
 **Duration**: 350 hours
 
 ---
@@ -122,7 +128,9 @@ Improve the Bubbaloop simulation stack by integrating or enhancing a MuJoCo-base
 - kornia-rs repository: https://github.com/kornia/kornia-rs
 
 **Possible Mentors**: Edgar Riba, Jian Shi, Christie Purackal
+
 **Difficulty**: Medium–Hard
+
 **Duration**: 350 hours
 
 ---
@@ -142,7 +150,9 @@ Connect the Bubbaloop learning framework to real robot hardware. Focus on hardwa
 - kornia-rs repository: https://github.com/kornia/kornia-rs
 
 **Possible Mentors**: Edgar Riba, Jian Shi, Christie Purackal, Miquel Farré
+
 **Difficulty**: Medium–Hard
+
 **Duration**: 350 hours
 
 ---
