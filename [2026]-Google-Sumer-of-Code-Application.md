@@ -33,27 +33,29 @@ We follow Google’s 2026 guidance on AI tooling for both contributors and mento
 
 ## Projects Index
 
-1. [CUDA acceleration for kornia-tensor and kornia-imgproc](#cuda-acceleration-for-kornia-tensor-and-kornia-imgproc)
+1. [GPU acceleration for kornia-tensor and kornia-imgproc](#gpu-acceleration-for-kornia-tensor-and-kornia-imgproc)
 2. [Expand kornia-vlm with ONNX/TensorRT backends](#expand-kornia-vlm-with-onnxtensorrt-backends)
 3. [kornia-SLAM: baseline Visual-Inertial Odometry (VIO)](#kornia-slam-baseline-visual-inertial-odometry-vio)
-4. [Bubbaloop robotics learning framework: navigation + manipulation demos](#bubbaloop-robotics-learning-framework-navigation--manipulation-demos)
+4. [Bubbaloop simulation integration and improvements (MuJoCo)](#bubbaloop-simulation-integration-and-improvements-mujoco)
+5. [Bubbaloop real-robot integration](#bubbaloop-real-robot-integration)
 
 **Projects are ordered by soft priority.**
 
 ---
 
-## 1. CUDA acceleration for kornia-tensor and kornia-imgproc
+## 1. GPU acceleration for kornia-tensor and kornia-imgproc
 
 **Description**
-Implement GPU kernels for core tensor ops and image processing transforms in Rust. Focus on frequently used operations (resize, warp_affine/warp_perspective, color transforms, distance transform) and ensure API parity with existing CPU implementations. Use CubeCL (multi-platform GPU compute in Rust) and/or native CUDA interop as appropriate.
+Implement GPU kernels for core tensor ops and image processing transforms in Rust. Focus on frequently used operations (resize, warp_affine/warp_perspective, color transforms, distance transform) and ensure API parity with existing CPU implementations.
 
 **Expected Outcomes**
-- Minimal CUDA backend for kornia-tensor ops used by kornia-imgproc
+- Minimal GPU backend for kornia-tensor ops used by kornia-imgproc
 - GPU implementations for a handful of high-impact transforms
 - Benchmarks vs CPU and basic docs/examples
 
 **Resources**
 - CubeCL (Rust GPU compute): https://github.com/tracel-ai/cubecl
+- Rust std on GPU (Vectorware blog): https://www.vectorware.com/blog/rust-std-on-gpu/
 - CUDA Toolkit docs: https://docs.nvidia.com/cuda/
 - kornia-rs repository: https://github.com/kornia/kornia-rs
 
@@ -88,7 +90,7 @@ Bring more vision-language models from kornia (PyTorch) into kornia-rs and deliv
 ## 3. kornia-SLAM: baseline Visual-Inertial Odometry (VIO)
 
 **Description**
-Formalize the kornia-SLAM crate into kornia-rs and implement a baseline visual-inertial odometry pipeline. Start with an RGB-D or stereo + IMU path (depending on data availability), then adapt to a minimal monocular + IMU baseline. Emphasis on a modular API that can later host learning-based modules.
+Formalize and extend our kornia-SLAM crate within kornia-rs and implement a baseline visual-inertial odometry pipeline. Extend the crate to support stereo VIO, add GPU support, optimize existing kernels, and extend functionality toward LiDAR SLAM techniques. Emphasis on a modular API that can later host learning-based modules.
 
 **Expected Outcomes**
 - kornia-slam crate integrated into workspace
@@ -104,18 +106,35 @@ Formalize the kornia-SLAM crate into kornia-rs and implement a baseline visual-i
 
 ---
 
-## 4. Bubbaloop robotics learning framework: navigation + manipulation demos
+## 4. Bubbaloop simulation integration and improvements (MuJoCo)
 
 **Description**
-Build a foundational robotics learning framework in Rust with two concrete end-to-end examples:
-1) A mobile rover navigation pipeline (A→B)
-2) A manipulation pipeline (e.g., coffee preparation)
-Focus on clear interfaces, simulation or hardware-optional tooling, and reusable training/evaluation scripts.
+Improve the Bubbaloop simulation stack by integrating or enhancing a MuJoCo-based workflow. Focus on stable simulation bindings, reproducible training/evaluation loops, and better tooling for dataset generation and benchmarking.
 
 **Expected Outcomes**
-- Base Bubbaloop framework with modular pipelines
-- Navigation + manipulation demos
+- MuJoCo integration with example tasks
+- Simulation-focused training/evaluation scripts
 - Documentation + demo video
+
+**Resources**
+- Kornia ecosystem (Bubbaloop listed): https://kornia.github.io/
+- kornia-rs repository: https://github.com/kornia/kornia-rs
+
+**Possible Mentors**: TBA
+**Difficulty**: Medium–Hard
+**Duration**: 350 hours
+
+---
+
+## 5. Bubbaloop real-robot integration
+
+**Description**
+Connect the Bubbaloop learning framework to real robot hardware. Focus on hardware abstraction, safety/recovery procedures, and a minimal real-world demo that mirrors a simulation task.
+
+**Expected Outcomes**
+- Hardware integration layer with a small example robot
+- Real-world demo aligned with a simulation scenario
+- Documentation + setup guide
 
 **Resources**
 - Kornia ecosystem (Bubbaloop listed): https://kornia.github.io/
