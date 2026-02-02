@@ -33,11 +33,11 @@ We follow Google’s 2026 guidance on AI tooling for both contributors and mento
 
 ## Projects Index
 
-1. [GPU acceleration for kornia-tensor and kornia-imgproc](#gpu-acceleration-for-kornia-tensor-and-kornia-imgproc)
-2. [Expand kornia-vlm with ONNX/TensorRT backends](#expand-kornia-vlm-with-onnxtensorrt-backends)
-3. [kornia-SLAM: baseline Visual-Inertial Odometry (VIO)](#kornia-slam-baseline-visual-inertial-odometry-vio)
-4. [Bubbaloop simulation integration and improvements (MuJoCo)](#bubbaloop-simulation-integration-and-improvements-mujoco)
-5. [Bubbaloop real-robot integration](#bubbaloop-real-robot-integration)
+1. [GPU acceleration for kornia-tensor and kornia-imgproc](#1-gpu-acceleration-for-kornia-tensor-and-kornia-imgproc)
+2. [Expand kornia-vlm with ONNX/TensorRT backends](#2-expand-kornia-vlm-with-onnxtensorrt-backends)
+3. [kornia-SLAM: baseline Visual-Inertial Odometry (VIO)](#3-kornia-slam-baseline-visual-inertial-odometry-vio)
+4. [Bubbaloop simulation integration and improvements (MuJoCo)](#4-bubbaloop-simulation-integration-and-improvements-mujoco)
+5. [Bubbaloop real-robot integration](#5-bubbaloop-real-robot-integration)
 
 **Projects are ordered by soft priority.**
 
@@ -46,7 +46,7 @@ We follow Google’s 2026 guidance on AI tooling for both contributors and mento
 ## 1. GPU acceleration for kornia-tensor and kornia-imgproc
 
 **Description**
-Implement GPU kernels for core tensor ops and image processing transforms in Rust. Focus on frequently used operations (resize, warp_affine/warp_perspective, color transforms, distance transform) and ensure API parity with existing CPU implementations.
+Implement GPU kernels for core tensor ops and image processing transforms in Rust. Focus on frequently used operations (resize, warp_affine/warp_perspective, color transforms, distance transform) and ensure API parity with existing CPU implementations. Use CubeCL (multi-platform GPU compute in Rust) and/or native CUDA interop as appropriate.
 
 **Expected Outcomes**
 - Minimal GPU backend for kornia-tensor ops used by kornia-imgproc
@@ -95,6 +95,7 @@ Formalize and extend our kornia-SLAM crate within kornia-rs and implement a base
 **Expected Outcomes**
 - kornia-slam crate integrated into workspace
 - Baseline VIO pipeline + dataset evaluation
+- Benchmarks for CPU/GPU performance and accuracy
 - Documentation + example CLI
 
 **Resources**
@@ -117,7 +118,7 @@ Improve the Bubbaloop simulation stack by integrating or enhancing a MuJoCo-base
 - Documentation + demo video
 
 **Resources**
-- Kornia ecosystem (Bubbaloop listed): https://kornia.github.io/
+- Bubbaloop repository: https://github.com/kornia/bubbaloop
 - kornia-rs repository: https://github.com/kornia/kornia-rs
 
 **Possible Mentors**: TBA
@@ -137,7 +138,7 @@ Connect the Bubbaloop learning framework to real robot hardware. Focus on hardwa
 - Documentation + setup guide
 
 **Resources**
-- Kornia ecosystem (Bubbaloop listed): https://kornia.github.io/
+- Bubbaloop repository: https://github.com/kornia/bubbaloop
 - kornia-rs repository: https://github.com/kornia/kornia-rs
 
 **Possible Mentors**: TBA
