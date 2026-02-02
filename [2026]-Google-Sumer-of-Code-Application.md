@@ -1,4 +1,4 @@
-![Google Summer of Code](https://raw.githubusercontent.com/kornia/data/main/gsoc_2026_banner.png)
+![Google Summer of Code](https://raw.githubusercontent.com/kornia/data/main/gsoc_2024_banner.png)
 
 ⚠️ ⚠️ [[ **READ APPLICATION PROTOCOL**]](https://github.com/kornia/kornia-rs/wiki/Google-Sumer-of-Code-Application) ⚠️ ⚠️
 
