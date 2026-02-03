@@ -51,7 +51,7 @@ The program duration is ~2months; we will be flexible but there are some major [
 The Full Program Timeline: https://developers.google.com/open-source/gsoc/timeline
 
 - [x] **Org Applications Open** - [ January 19, 2026 (18:00 UTC) ] :clapper: :heavy_check_mark:
-- [ ] **Org Application Deadline** - [ February 3, 2026 (18:00 UTC) ] :date:
+- [x] **Org Application Deadline** - [ February 3, 2026 (18:00 UTC) ] :date:
 - [ ] **Org Application Review Period** - [ February 3 – February 18, 2026 ]
 - [ ] **Accepted Orgs Announced** - [ February 19, 2026 (18:00 UTC) ] :pray:
 - [ ] **Potential Contributors Discuss Ideas** - [ February 19 – March 15, 2026 ]
