@@ -103,7 +103,7 @@ Formalize and extend our kornia-SLAM crate within kornia-rs and implement a base
 - Documentation + example CLI
 
 **Resources**
-
+- ORB SLAM3 repository: https://github.com/UZ-SLAMLab/ORB_SLAM3
 
 **Possible Mentors**: Christie Purackal, Dmytro Mishkin, Edgar Riba
 
