@@ -10,7 +10,7 @@ _more info:_ https://developers.google.com/open-source/gsoc/resources/marketing
 
 1. **Are you a >=18; oss beginner or student in an eligible country ? [ [READ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) ]** :student: :world_map: 
 2. **GO** through the [[ **PROJECT IDEAS** ]](https://github.com/kornia/kornia-rs/wiki/%5B2026%5D-Google-Sumer-of-Code-Application) page :page_facing_up: 
-4. Pre-Apply to this [[ **FORM** ]](https://docs.google.com/forms/d/e/1FAIpQLSe_hzW66VckWIX0Gd9RVQ6Kzd02RjmDbOVctbU1Z9Sz0pdVGQ/viewform?usp=pp_url) **AND** join Kornia Discord [[ **JOIN** ](https://discord.com/invite/HfnywwpBnD)]
+4. Pre-Apply to this [[ **FORM** ]](https://docs.google.com/forms/d/e/1FAIpQLSfYQ1Y4L8gzbpr12pCFW4vt23J4zhgPKKj4yKsuMz8qd1ECpA/viewform?usp=header) **AND** join Kornia Discord [[ **JOIN** ](https://discord.com/invite/HfnywwpBnD)]
 5. **COMPLETE PREREQS** (required): introduce yourself in Discord, make **1 small accepted PR**, and share a proposal draft with a mentor.
 6. **IF** you are contacted by a mentor **THEN** write the project proposal :writing_hand:
 7. **ELSE** improve your skills and try next year :repeat:
